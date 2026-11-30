@@ -1,0 +1,72 @@
+Microsoft Visual Studio Solution File, Format Version 12.00
+# Visual Studio Version 17
+VisualStudioVersion = 17.0.31903.59
+MinimumVisualStudioVersion = 10.0.40219.1
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio01", "Ejercicio01\Ejercicio01.csproj", "{C7000000-0000-4000-8000-000000000401}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio02", "Ejercicio02\Ejercicio02.csproj", "{C7000000-0000-4000-8000-000000000402}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio03", "Ejercicio03\Ejercicio03.csproj", "{C7000000-0000-4000-8000-000000000403}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio04", "Ejercicio04\Ejercicio04.csproj", "{C7000000-0000-4000-8000-000000000404}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio05", "Ejercicio05\Ejercicio05.csproj", "{C7000000-0000-4000-8000-000000000405}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio06", "Ejercicio06\Ejercicio06.csproj", "{C7000000-0000-4000-8000-000000000406}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio07_SinCaptura", "Ejercicio07_SinCaptura\Ejercicio07_SinCaptura.csproj", "{C7000000-0000-4000-8000-000000000407}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio07_ConCaptura", "Ejercicio07_ConCaptura\Ejercicio07_ConCaptura.csproj", "{C7000000-0000-4000-8000-000000000408}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio08", "Ejercicio08\Ejercicio08.csproj", "{C7000000-0000-4000-8000-000000000409}"
+EndProject
+Project("{9A19103F-16F7-4668-BE54-9A1E7A4F7556}") = "Ejercicio09", "Ejercicio09\Ejercicio09.csproj", "{C7000000-0000-4000-8000-000000000410}"
+EndProject
+Global
+	GlobalSection(SolutionConfigurationPlatforms) = preSolution
+		Debug|Any CPU = Debug|Any CPU
+		Release|Any CPU = Release|Any CPU
+	EndGlobalSection
+	GlobalSection(ProjectConfigurationPlatforms) = postSolution
+		{C7000000-0000-4000-8000-000000000401}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000401}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000401}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000401}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000402}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000402}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000402}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000402}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000403}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000403}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000403}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000403}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000404}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000404}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000404}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000404}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000405}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000405}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000405}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000405}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000406}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000406}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000406}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000406}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000407}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000407}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000407}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000407}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000408}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000408}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000408}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000408}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000409}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000409}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000409}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000409}.Release|Any CPU.Build.0 = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000410}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000410}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{C7000000-0000-4000-8000-000000000410}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{C7000000-0000-4000-8000-000000000410}.Release|Any CPU.Build.0 = Release|Any CPU
+	EndGlobalSection
+EndGlobal

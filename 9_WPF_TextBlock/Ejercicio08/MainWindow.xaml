@@ -1,0 +1,15 @@
+<Window x:Class="WpfTextBlock.Ejercicio08.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="Run y Span" Width="470" Height="160">
+    <TextBlock Margin="20" TextWrapping="Wrap" FontSize="16">
+        <Span Foreground="Blue" FontSize="20">
+            <Run Text="Este es un " /><Run Foreground="Red" Text="ejemplo" /><Run Text=" de cómo " />
+            <Run Foreground="Green" FontWeight="Bold" Text="Span" />
+            <Run Text=" permite incluir diferentes elementos, como un " /><Hyperlink Foreground="DarkBlue"
+                NavigateUri="https://www.w3.org/" RequestNavigate="AbrirEnlace">enlace</Hyperlink><Run Text="." />
+        </Span>
+        <LineBreak />
+        <Run Foreground="Purple" FontStyle="Italic" Text="Run" /><Run Text=" solo aplica estilos a su propio texto." />
+    </TextBlock>
+</Window>
