@@ -1,0 +1,12 @@
+<Window x:Class="WpfBasicos.Ejercicio02.MainWindow"
+        xmlns="http://schemas.microsoft.com/winfx/2006/xaml/presentation"
+        xmlns:x="http://schemas.microsoft.com/winfx/2006/xaml"
+        Title="MainWindow" Width="800" Height="450">
+    <WrapPanel Orientation="Horizontal">
+        <Button Content="Botón 1" />
+        <Button Content="Botón 2" />
+        <Button Content="Botón 3" />
+        <Button Content="Botón 4" />
+        <Button Content="Botón 5" />
+    </WrapPanel>
+</Window>
